@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>My Portfolio</title>
+</head>
+<body>
+  <div class="container">
+    <!-- BOX 1 -->
+    <section class="portfolio-title">
+      <div class="menu-icon" id="menu-icon">☰</div>
+      <h1 id="logo">MY PORTFOLIO</h1>
+    </section>
+
+    <nav class="navbar">
+      <ul id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <section class="parent">
+      <div class="profile-box">
+        <img src="image.jpeg" alt="John Llyod Cadalso" />
+        <div class="text-box">
+          <h2>HI!! I'M JOHN LLYOD T. CADALSO</h2>
+          <p>
+            "I'M AN IT STUDENT<br />
+            CONNECTING IDEAS TODAY FOR A<br />
+            SMARTER TOMORROW."
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const menuIcon = document.getElementById("menu-icon");
+    const navLinks = document.getElementById("nav-links");
+
+    menuIcon.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
