@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="about.css" />
+  <title>My Portfolio</title>
+</head>
+<body>
+  <div class="container">
+    <!-- BOX 1 -->
+    <section class="portfolio-title">
+      <div class="menu-icon" id="menu-icon">☰</div>
+      <h1 id="logo">MY PORTFOLIO</h1>
+    </section>
+
+    <nav class="navbar">
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" id = "active-btn">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <section class="parent">
+      <div class="profile-box">
+        <img src="image.jpeg" alt="John Llyod Cadalso" />
+        <div class="text-box">
+          
+          <p>
+              I'm John llyod T. Cadalso i'm<br />
+              Passionate developer skilled in C++ and PHP, <br />
+              building clean and efficient applications.
+          </p>
+       <div class="skills">
+        <h2>Teck Stack</h2>
+    <img src="C++.png" alt="C++ Logo" class="skill-logo" style="width: 60px; height: auto;" />
+    <img src="PHP.png" alt="PHP Logo" class="skill-logo" style="width: 60px; height: auto;" />
+</div>
+      </div>
+    </section>
+    <footer class="footer">
+  <p>&copy; 2025 John Llyod T. Cadalso. All rights reserved.</p>
+  <div class="social-links">
+    
+  </div>
+</footer>
+  </div>
+
+  <script>
+    const menuIcon = document.getElementById("menu-icon");
+    const navLinks = document.getElementById("nav-links");
+
+    menuIcon.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

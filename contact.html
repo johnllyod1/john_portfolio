@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="contact.css" />
+  <title>My Portfolio</title>
+</head>
+<body>
+  <div class="container">
+    <!-- BOX 1 -->
+    <section class="portfolio-title">
+      <div class="menu-icon" id="menu-icon">☰</div>
+      <h1 id="logo">MY PORTFOLIO</h1>
+    </section>
+
+    <nav class="navbar">
+      <ul id="nav-links">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" id = "active-btn">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <section class="parent">
+      <div class="profile-box">
+        <img src="image.jpeg" alt="John Llyod Cadalso" />
+        <div class="text-box">
+          <h2>Contact me in this down below ↓</h2>
+          <p>Gmail : <a href ="https://mail.google.com/mail/u/0/?hl=fil#inbox?compose=new"
+            target="blank">Cadalsollyod@gmail.com</a></p>
+            <br />
+          <p>Facebook: <a href ="https://www.facebook.com/john.llyod.cadalso"
+            target="blank">John Llyod Cadalso</a></p>
+            <br />
+            <p>Phone: 09630137524 </p>
+            </ul>
+             
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+  <p>&copy; 2025 John Llyod T. Cadalso. All rights reserved.</p>
+  <div class="social-links">
+    
+  </div>
+</footer>
+  </div>
+
+  <script>
+    const menuIcon = document.getElementById("menu-icon");
+    const navLinks = document.getElementById("nav-links");
+
+    menuIcon.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
